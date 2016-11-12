@@ -30,7 +30,7 @@ kinectInstance.onFrame = function (frameData) {
     //Do whatever you want with frameData!!
 }
 ```
-Is fired when a body frame comes in. See section on data formats for more.
+Is fired when a body frame comes in. See [section on data formats](https://github.com/2BoysAndHats/KinectJSBridge/wiki/Data-Formats) for more.
 
 #### ```onGesture```
 
@@ -44,7 +44,7 @@ kinectInstance.onGesture = function (gestureData) {
     //Do whatever you want with gestureData!!
 }
 ```
-Is fired when a user does a gesture. Currently only works with the closest user. See section on data formats for more.
+Is fired when a user does a gesture. Currently only works with the closest user. See [section on data formats](https://github.com/2BoysAndHats/KinectJSBridge/wiki/Data-Formats) for more.
 
 ### Static methods:
 #### ```Kinect.scaleX(x)```
