@@ -89,3 +89,32 @@ It contains:
 ### ```trackingID```
 
 __Int__: A unique ID that identifies the body.
+
+# The ```onGesture``` data format.
+
+```onGesture``` returns a single object that looks like this:
+
+```js
+{GestureType:1,TrackingID:72057594037928400}
+```
+
+### ```GestureType```
+
+__Int__: A number that represents the gesture type as according to ```Kinect.GESTURE_TYPES```
+
+The possible values are:
+
+0: "joinedHands"
+1: "waveRight"
+2: "waveLeft"
+3: "menu"
+4: "swipeLeft"
+5: "swipeRight"
+6: "swipeUp"
+7: "swipeDown"
+8: "zoomIn"
+9: "zoomOut" 
+
+### ```TrackingID```
+
+__Int__: A Unique ID that identifies the body that did the gesture.
