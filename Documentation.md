@@ -47,10 +47,14 @@ kinectInstance.onGesture = function (gestureData) {
 Is fired when a user does a gesture. Currently only works with the closest user. See [section on data formats](https://github.com/2BoysAndHats/KinectJSBridge/wiki/Data-Formats) for more.
 
 ### Static methods:
-#### ```Kinect.scaleX(x)```
+#### ```Kinect.scaleX(x [,width])```
 
 This function takes a joint x, and scales it to within the screen's size. Use with every joint, otherwise expect weird results.
 
-#### ```Kinect.scaleY(y)```
+The optional parameter width is the screen width by default, change if you want smaller view range.
+
+#### ```Kinect.scaleY(y [,height])```
 
 This function takes a joint y, and scales it to within the screen's size. Use with every joint, otherwise expect weird results.
+
+The optional parameter height is the screen height by default, change if you want smaller view range.
